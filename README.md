@@ -33,17 +33,17 @@ I build clean, real products — from AI platforms to school systems and desktop
 <div align="center">
 
 <a href="https://github.com/AbolfazlNasiriDev/NexoraAi">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=AbolfazlNasiriDev&repo=NexoraAi&border_color=D1FAE5&bg_color=FFFFFF&title_color=059669&icon_color=10B981&text_color=334155" width="49%" alt="NexoraAi" />
+  <img src="https://github-stats-extended.vercel.app/api/pin/?username=AbolfazlNasiriDev&repo=NexoraAi&border_color=D1FAE5&bg_color=FFFFFF&title_color=059669&icon_color=10B981&text_color=334155" width="49%" alt="NexoraAi" />
 </a>
 <a href="https://github.com/AbolfazlNasiriDev/ZavroClient">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=AbolfazlNasiriDev&repo=ZavroClient&border_color=D1FAE5&bg_color=FFFFFF&title_color=059669&icon_color=10B981&text_color=334155" width="49%" alt="ZavroClient" />
+  <img src="https://github-stats-extended.vercel.app/api/pin/?username=AbolfazlNasiriDev&repo=ZavroClient&border_color=D1FAE5&bg_color=FFFFFF&title_color=059669&icon_color=10B981&text_color=334155" width="49%" alt="ZavroClient" />
 </a>
 <br/>
 <a href="https://github.com/AbolfazlNasiriDev/AbolfazlNasiri">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=AbolfazlNasiriDev&repo=AbolfazlNasiri&border_color=D1FAE5&bg_color=FFFFFF&title_color=059669&icon_color=10B981&text_color=334155" width="49%" alt="Portfolio" />
+  <img src="https://github-stats-extended.vercel.app/api/pin/?username=AbolfazlNasiriDev&repo=AbolfazlNasiri&border_color=D1FAE5&bg_color=FFFFFF&title_color=059669&icon_color=10B981&text_color=334155" width="49%" alt="Portfolio" />
 </a>
 <a href="https://github.com/AbolfazlNasiriDev/nexora">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=AbolfazlNasiriDev&repo=nexora&border_color=D1FAE5&bg_color=FFFFFF&title_color=059669&icon_color=10B981&text_color=334155" width="49%" alt="Nexora" />
+  <img src="https://github-stats-extended.vercel.app/api/pin/?username=AbolfazlNasiriDev&repo=nexora&border_color=D1FAE5&bg_color=FFFFFF&title_color=059669&icon_color=10B981&text_color=334155" width="49%" alt="Nexora" />
 </a>
 
 <br/><br/>
@@ -74,13 +74,12 @@ I build clean, real products — from AI platforms to school systems and desktop
 
 ### 📊 GitHub Stats
 
-<img src="https://github-readme-stats.vercel.app/api?username=AbolfazlNasiriDev&show_icons=true&hide_border=false&border_color=D1FAE5&bg_color=FFFFFF&title_color=059669&icon_color=10B981&text_color=334155&count_private=true" width="49%" alt="GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AbolfazlNasiriDev&layout=compact&hide_border=false&border_color=D1FAE5&bg_color=FFFFFF&title_color=059669&text_color=334155&langs_count=8" width="49%" alt="Top languages" />
+<img src="https://github-stats-extended.vercel.app/api?username=AbolfazlNasiriDev&show_icons=true&hide_border=false&border_color=D1FAE5&bg_color=FFFFFF&title_color=059669&icon_color=10B981&text_color=334155&count_private=true" width="49%" alt="GitHub stats" />
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=AbolfazlNasiriDev&layout=compact&hide_border=false&border_color=D1FAE5&bg_color=FFFFFF&title_color=059669&text_color=334155&langs_count=8" width="49%" alt="Top languages" />
 
 <br/>
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=AbolfazlNasiriDev&theme=transparent&hide_border=true&ring=10B981&fire=059669&currStreakLabel=059669&sideNums=334155&sideLabels=334155&dates=64748B" width="49%" alt="GitHub streak" />
-<img src="https://github-profile-trophy.vercel.app/?username=AbolfazlNasiriDev&theme=flat&no-frame=true&no-bg=true&margin-w=4&title=Stars,Followers,Commits,Repositories" width="49%" alt="Trophies" />
 
 </div>
 
