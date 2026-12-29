@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="290" viewBox="0 0 1200 290" fill="none" role="img" aria-label="Tech Stack and Tooling">
+  <defs>
+    
+    <linearGradient id="stack-glass-backdrop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F6FAFD"/>
+      <stop offset="50%" stop-color="#EDF8F5"/>
+      <stop offset="100%" stop-color="#F4F3FF"/>
+    </linearGradient>
+    <linearGradient id="stack-glass-accent-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#059669"/>
+      <stop offset="50%" stop-color="#0D9488"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+    <linearGradient id="stack-glass-glass-fill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.86"/>
+      <stop offset="55%" stop-color="#FFFFFF" stop-opacity="0.64"/>
+      <stop offset="100%" stop-color="#F8FAFC" stop-opacity="0.54"/>
+    </linearGradient>
+    <linearGradient id="stack-glass-glass-sheen" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="stack-glass-glass-rim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.98"/>
+      <stop offset="45%" stop-color="#A7F3D0" stop-opacity="0.72"/>
+      <stop offset="75%" stop-color="#BAE6FD" stop-opacity="0.68"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.92"/>
+    </linearGradient>
+    <linearGradient id="stack-glass-chip-fill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#F1F5F9" stop-opacity="0.68"/>
+    </linearGradient>
+    <linearGradient id="stack-glass-sweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.52"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="stack-glass-shadow" x="-12%" y="-16%" width="124%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#0F172A" flood-opacity="0.075"/>
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0D9488" flood-opacity="0.06"/>
+    </filter>
+    <filter id="stack-glass-orb-blur" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="56"/>
+    </filter>
+    <filter id="stack-glass-orb-blur-lg" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="66"/>
+    </filter>
+    <clipPath id="stack-glass-outer">
+      <rect x="0.75" y="38.75" width="1198.5" height="250.5" rx="24"/>
+    </clipPath>
+  </defs>
+
+  <!-- Section Header -->
+  <circle cx="10" cy="18" r="4" fill="#10B981"/>
+  <circle cx="10" cy="18" r="7.5" fill="#10B981" opacity="0.16"/>
+  <text x="24" y="22" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.8" font-weight="700" letter-spacing="1.2" fill="#0B1324">03 / TECH STACK &amp; TOOLING</text>
+  <text x="1194" y="22" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.6" font-weight="600" letter-spacing="1" fill="#475569">DAILY DRIVERS &amp; PRODUCTION STACK</text>
+
+  <!-- Luminous Glass Backdrop -->
+  <g clip-path="url(#stack-glass-outer)">
+    <rect x="0" y="38" width="1200" height="252" fill="url(#stack-glass-backdrop)"/>
+    <g filter="url(#stack-glass-orb-blur)">
+      <ellipse cx="220" cy="90" rx="230" ry="130" fill="#5EEAD4" opacity="0.38"/>
+      <ellipse cx="640" cy="260" rx="260" ry="130" fill="#C4B5FD" opacity="0.36"/>
+      <ellipse cx="1040" cy="100" rx="230" ry="135" fill="#38BDF8" opacity="0.36"/>
+    </g>
+
+    <!-- Floating Frosted Glass Container -->
+    <g filter="url(#stack-glass-shadow)">
+      <rect x="24" y="60" width="1152" height="213" rx="20" fill="url(#stack-glass-glass-fill)" stroke="url(#stack-glass-glass-rim)" stroke-width="1.5"/>
+    </g>
+    <rect x="24" y="60" width="1152" height="50" rx="20" fill="url(#stack-glass-glass-sheen)" opacity="0.48"/>
+  <text x="52" y="100" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.8" font-weight="700" letter-spacing="0.9" fill="#475569">BACKEND &amp; LANGUAGES</text>
+  <g transform="translate(274, 78)"><rect width="83" height="35" rx="11" fill="url(#stack-glass-chip-fill)" stroke="#FFFFFF" stroke-width="1.3"/><circle cx="15" cy="17.5" r="4.2" fill="#3572A5"/><text x="27" y="22" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.8" font-weight="600" fill="#0B1324">Python</text></g>
+  <g transform="translate(367, 78)"><rect width="107" height="35" rx="11" fill="url(#stack-glass-chip-fill)" stroke="#FFFFFF" stroke-width="1.3"/><circle cx="15" cy="17.5" r="4.2" fill="#3178C6"/><text x="27" y="22" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.8" font-weight="600" fill="#0B1324">TypeScript</text></g>
+  <g transform="translate(484, 78)"><rect width="107" height="35" rx="11" fill="url(#stack-glass-chip-fill)" stroke="#FFFFFF" stroke-width="1.3"/><circle cx="15" cy="17.5" r="4.2" fill="#EAB308"/><text x="27" y="22" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.8" font-weight="600" fill="#0B1324">JavaScript</text></g>
+  <g transform="translate(601, 78)"><rect width="72" height="35" rx="11" fill="url(#stack-glass-chip-fill)" stroke="#FFFFFF" stroke-width="1.3"/><circle cx="15" cy="17.5" r="4.2" fill="#C2410C"/><text x="27" y="22" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.8" font-weight="600" fill="#0B1324">Rust</text></g>
+  <g transform="translate(683, 78)"><rect width="90" height="35" rx="11" fill="url(#stack-glass-chip-fill)" stroke="#FFFFFF" stroke-width="1.3"/><circle cx="15" cy="17.5" r="4.2" fill="#009688"/><text x="27" y="22" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.8" font-weight="600" fill="#0B1324">FastAPI</text></g>
+  <g transform="translate(783, 78)"><rect width="87" height="35" rx="11" fill="url(#stack-glass-chip-fill)" stroke="#FFFFFF" stroke-width="1.3"/><circle cx="15" cy="17.5" r="4.2" fill="#16A34A"/><text x="27" y="22" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.8" font-weight="600" fill="#0B1324">Node.js</text></g>
+  <line x1="48" y1="131" x2="1152" y2="131" stroke="#FFFFFF" stroke-width="1.2" opacity="0.9"/>
+  <line x1="48" y1="132" x2="1152" y2="132" stroke="#0F172A" stroke-width="0.6" opacity="0.06"/>
+  <text x="52" y="171" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.8" font-weight="700" letter-spacing="0.9" fill="#475569">FRONTEND &amp; INTERFACE</text>
+  <g transform="translate(274, 149)"><rect width="84" height="35" rx="11" fill="url(#stack-glass-chip-fill)" stroke="#FFFFFF" stroke-width="1.3"/><circle cx="15" cy="17.5" r="4.2" fill="#0F172A"/><text x="27" y="22" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.8" font-weight="600" fill="#0B1324">Next.js</text></g>
+  <g transform="translate(368, 149)"><rect width="76" height="35" rx="11" fill="url(#stack-glass-chip-fill)" stroke="#FFFFFF" stroke-width="1.3"/><circle cx="15" cy="17.5" r="4.2" fill="#0EA5E9"/><text x="27" y="22" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.8" font-weight="600" fill="#0B1324">React</text></g>
+  <g transform="translate(454, 149)"><rect width="124" height="35" rx="11" fill="url(#stack-glass-chip-fill)" stroke="#FFFFFF" stroke-width="1.3"/><circle cx="15" cy="17.5" r="4.2" fill="#06B6D4"/><text x="27" y="22" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.8" font-weight="600" fill="#0B1324">Tailwind CSS</text></g>
+  <g transform="translate(588, 149)"><rect width="129" height="35" rx="11" fill="url(#stack-glass-chip-fill)" stroke="#FFFFFF" stroke-width="1.3"/><circle cx="15" cy="17.5" r="4.2" fill="#C026D3"/><text x="27" y="22" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.8" font-weight="600" fill="#0B1324">Framer Motion</text></g>
+  <g transform="translate(727, 149)"><rect width="85" height="35" rx="11" fill="url(#stack-glass-chip-fill)" stroke="#FFFFFF" stroke-width="1.3"/><circle cx="15" cy="17.5" r="4.2" fill="#EA580C"/><text x="27" y="22" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.8" font-weight="600" fill="#0B1324">HTML5</text></g>
+  <g transform="translate(822, 149)"><rect width="74" height="35" rx="11" fill="url(#stack-glass-chip-fill)" stroke="#FFFFFF" stroke-width="1.3"/><circle cx="15" cy="17.5" r="4.2" fill="#7C3AED"/><text x="27" y="22" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.8" font-weight="600" fill="#0B1324">CSS3</text></g>
+  <line x1="48" y1="202" x2="1152" y2="202" stroke="#FFFFFF" stroke-width="1.2" opacity="0.9"/>
+  <line x1="48" y1="203" x2="1152" y2="203" stroke="#0F172A" stroke-width="0.6" opacity="0.06"/>
+  <text x="52" y="242" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.8" font-weight="700" letter-spacing="0.9" fill="#475569">DATA &amp; INFRASTRUCTURE</text>
+  <g transform="translate(274, 220)"><rect width="113" height="35" rx="11" fill="url(#stack-glass-chip-fill)" stroke="#FFFFFF" stroke-width="1.3"/><circle cx="15" cy="17.5" r="4.2" fill="#4169E1"/><text x="27" y="22" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.8" font-weight="600" fill="#0B1324">PostgreSQL</text></g>
+  <g transform="translate(397, 220)"><rect width="85" height="35" rx="11" fill="url(#stack-glass-chip-fill)" stroke="#FFFFFF" stroke-width="1.3"/><circle cx="15" cy="17.5" r="4.2" fill="#0369A1"/><text x="27" y="22" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.8" font-weight="600" fill="#0B1324">MySQL</text></g>
+  <g transform="translate(492, 220)"><rect width="99" height="35" rx="11" fill="url(#stack-glass-chip-fill)" stroke="#FFFFFF" stroke-width="1.3"/><circle cx="15" cy="17.5" r="4.2" fill="#10B981"/><text x="27" y="22" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.8" font-weight="600" fill="#0B1324">Supabase</text></g>
+  <g transform="translate(601, 220)"><rect width="84" height="35" rx="11" fill="url(#stack-glass-chip-fill)" stroke="#FFFFFF" stroke-width="1.3"/><circle cx="15" cy="17.5" r="4.2" fill="#5A67D8"/><text x="27" y="22" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.8" font-weight="600" fill="#0B1324">Prisma</text></g>
+  <g transform="translate(695, 220)"><rect width="83" height="35" rx="11" fill="url(#stack-glass-chip-fill)" stroke="#FFFFFF" stroke-width="1.3"/><circle cx="15" cy="17.5" r="4.2" fill="#2496ED"/><text x="27" y="22" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.8" font-weight="600" fill="#0B1324">Docker</text></g>
+  <g transform="translate(788, 220)"><rect width="75" height="35" rx="11" fill="url(#stack-glass-chip-fill)" stroke="#FFFFFF" stroke-width="1.3"/><circle cx="15" cy="17.5" r="4.2" fill="#D97706"/><text x="27" y="22" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.8" font-weight="600" fill="#0B1324">Linux</text></g>
+  <g transform="translate(873, 220)"><rect width="116" height="35" rx="11" fill="url(#stack-glass-chip-fill)" stroke="#FFFFFF" stroke-width="1.3"/><circle cx="15" cy="17.5" r="4.2" fill="#EA580C"/><text x="27" y="22" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.8" font-weight="600" fill="#0B1324">Git &amp; GitHub</text></g>
+  </g>
+  <rect x="0.75" y="38.75" width="1198.5" height="250.5" rx="24" stroke="#D8EAE6" stroke-width="1.25"/>
+</svg>

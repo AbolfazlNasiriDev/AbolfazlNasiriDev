@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" fill="none" role="img" aria-label="Engineering Focus">
+  <defs>
+    
+    <linearGradient id="craft-glass-backdrop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F6FAFD"/>
+      <stop offset="50%" stop-color="#EDF8F5"/>
+      <stop offset="100%" stop-color="#F4F3FF"/>
+    </linearGradient>
+    <linearGradient id="craft-glass-accent-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#059669"/>
+      <stop offset="50%" stop-color="#0D9488"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+    <linearGradient id="craft-glass-glass-fill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.86"/>
+      <stop offset="55%" stop-color="#FFFFFF" stop-opacity="0.64"/>
+      <stop offset="100%" stop-color="#F8FAFC" stop-opacity="0.54"/>
+    </linearGradient>
+    <linearGradient id="craft-glass-glass-sheen" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="craft-glass-glass-rim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.98"/>
+      <stop offset="45%" stop-color="#A7F3D0" stop-opacity="0.72"/>
+      <stop offset="75%" stop-color="#BAE6FD" stop-opacity="0.68"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.92"/>
+    </linearGradient>
+    <linearGradient id="craft-glass-chip-fill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#F1F5F9" stop-opacity="0.68"/>
+    </linearGradient>
+    <linearGradient id="craft-glass-sweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.52"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="craft-glass-shadow" x="-12%" y="-16%" width="124%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#0F172A" flood-opacity="0.075"/>
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0D9488" flood-opacity="0.06"/>
+    </filter>
+    <filter id="craft-glass-orb-blur" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="56"/>
+    </filter>
+    <filter id="craft-glass-orb-blur-lg" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="66"/>
+    </filter>
+    <clipPath id="craft-glass-outer">
+      <rect x="0.75" y="38.75" width="1198.5" height="220.5" rx="24"/>
+    </clipPath>
+  </defs>
+
+  <!-- Section Header -->
+  <circle cx="10" cy="18" r="4" fill="#10B981"/>
+  <circle cx="10" cy="18" r="7.5" fill="#10B981" opacity="0.16"/>
+  <text x="24" y="22" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.8" font-weight="700" letter-spacing="1.2" fill="#0B1324">01 / ENGINEERING FOCUS</text>
+  <text x="1194" y="22" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.6" font-weight="600" letter-spacing="1" fill="#475569">ARCHITECTURE · PRODUCT · PERFORMANCE</text>
+
+  <!-- Luminous Glass Canvas -->
+  <g clip-path="url(#craft-glass-outer)">
+    <rect x="0" y="38" width="1200" height="222" fill="url(#craft-glass-backdrop)"/>
+    <g filter="url(#craft-glass-orb-blur)">
+      <ellipse cx="180" cy="80" rx="220" ry="130" fill="#34D399" opacity="0.38"/>
+      <ellipse cx="620" cy="240" rx="260" ry="130" fill="#38BDF8" opacity="0.34"/>
+      <ellipse cx="1060" cy="70" rx="210" ry="120" fill="#C4B5FD" opacity="0.36"/>
+    </g>
+    <g transform="translate(0, 38)">
+  <g transform="translate(24, 24)">
+    <g filter="url(#craft-glass-shadow)">
+      <rect width="368" height="174" rx="18" fill="url(#craft-glass-glass-fill)" stroke="url(#craft-glass-glass-rim)" stroke-width="1.4"/>
+    </g>
+    <rect x="0" y="0" width="368" height="48" rx="18" fill="url(#craft-glass-glass-sheen)" opacity="0.52"/>
+    <rect x="24" y="22" width="42" height="42" rx="13" fill="url(#craft-glass-chip-fill)" stroke="#FFFFFF" stroke-width="1.3"/>
+    <g transform="translate(33, 31)"><path d="M12 5L4 9.5L12 14L20 9.5L12 5Z" stroke="#059669" stroke-width="1.8" stroke-linejoin="round"/><path d="M4 14L12 18.5L20 14" stroke="#059669" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <text x="80" y="40" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="750" fill="#0B1324">Backend &amp; APIs</text>
+    <text x="80" y="57" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" font-weight="600" fill="#475569">01 · PILLAR</text>
+    <text x="24" y="92" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.4" fill="#334155">High-throughput REST APIs, auth flows,</text>
+    <text x="24" y="112" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.4" fill="#334155">and clean relational schemas built to scale.</text>
+    <line x1="24" y1="133" x2="344" y2="133" stroke="#FFFFFF" stroke-width="1.1" opacity="0.9"/>
+    <line x1="24" y1="134" x2="344" y2="134" stroke="#0F172A" stroke-width="0.6" opacity="0.07"/>
+    <text x="24" y="155" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.1" font-weight="600" fill="#059669">Python · FastAPI · Prisma · SQL</text>
+  </g>
+  <g transform="translate(416, 24)">
+    <g filter="url(#craft-glass-shadow)">
+      <rect width="368" height="174" rx="18" fill="url(#craft-glass-glass-fill)" stroke="url(#craft-glass-glass-rim)" stroke-width="1.4"/>
+    </g>
+    <rect x="0" y="0" width="368" height="48" rx="18" fill="url(#craft-glass-glass-sheen)" opacity="0.52"/>
+    <rect x="24" y="22" width="42" height="42" rx="13" fill="url(#craft-glass-chip-fill)" stroke="#FFFFFF" stroke-width="1.3"/>
+    <g transform="translate(33, 31)"><rect x="3.5" y="5" width="17" height="14" rx="2.5" stroke="#0284C7" stroke-width="1.8"/><line x1="3.5" y1="9.5" x2="20.5" y2="9.5" stroke="#0284C7" stroke-width="1.8"/><circle cx="7" cy="7.25" r="0.95" fill="#0284C7"/><circle cx="9.8" cy="7.25" r="0.95" fill="#0284C7"/></g>
+    <text x="80" y="40" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="750" fill="#0B1324">Modern Web Systems</text>
+    <text x="80" y="57" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" font-weight="600" fill="#475569">02 · PILLAR</text>
+    <text x="24" y="92" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.4" fill="#334155">Fast, responsive, accessible interfaces</text>
+    <text x="24" y="112" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.4" fill="#334155">with thoughtful typography and motion.</text>
+    <line x1="24" y1="133" x2="344" y2="133" stroke="#FFFFFF" stroke-width="1.1" opacity="0.9"/>
+    <line x1="24" y1="134" x2="344" y2="134" stroke="#0F172A" stroke-width="0.6" opacity="0.07"/>
+    <text x="24" y="155" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.1" font-weight="600" fill="#0284C7">Next.js · React · TypeScript · Tailwind</text>
+  </g>
+  <g transform="translate(808, 24)">
+    <g filter="url(#craft-glass-shadow)">
+      <rect width="368" height="174" rx="18" fill="url(#craft-glass-glass-fill)" stroke="url(#craft-glass-glass-rim)" stroke-width="1.4"/>
+    </g>
+    <rect x="0" y="0" width="368" height="48" rx="18" fill="url(#craft-glass-glass-sheen)" opacity="0.52"/>
+    <rect x="24" y="22" width="42" height="42" rx="13" fill="url(#craft-glass-chip-fill)" stroke="#FFFFFF" stroke-width="1.3"/>
+    <g transform="translate(33, 31)"><path d="M12 3.5L14.2 9.2L20 11.5L14.2 13.8L12 19.5L9.8 13.8L4 11.5L9.8 9.2L12 3.5Z" stroke="#0D9488" stroke-width="1.8" stroke-linejoin="round"/></g>
+    <text x="80" y="40" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="750" fill="#0B1324">AI &amp; Systems</text>
+    <text x="80" y="57" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" font-weight="600" fill="#475569">03 · PILLAR</text>
+    <text x="24" y="92" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.4" fill="#334155">Practical AI workflows, automation tools,</text>
+    <text x="24" y="112" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.4" fill="#334155">and reliable software built for daily use.</text>
+    <line x1="24" y1="133" x2="344" y2="133" stroke="#FFFFFF" stroke-width="1.1" opacity="0.9"/>
+    <line x1="24" y1="134" x2="344" y2="134" stroke="#0F172A" stroke-width="0.6" opacity="0.07"/>
+    <text x="24" y="155" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.1" font-weight="600" fill="#0D9488">AI Workflows · Automation · Rust</text>
+  </g>
+    </g>
+  </g>
+  <rect x="0.75" y="38.75" width="1198.5" height="220.5" rx="24" stroke="#D8EAE6" stroke-width="1.25"/>
+</svg>

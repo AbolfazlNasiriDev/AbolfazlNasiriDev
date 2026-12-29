@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="204" viewBox="0 0 1200 204" fill="none" role="img" aria-label="Personal Studio — abolfazlnasiri.com">
+  <defs>
+    
+    <linearGradient id="studio-glass-backdrop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F6FAFD"/>
+      <stop offset="50%" stop-color="#EDF8F5"/>
+      <stop offset="100%" stop-color="#F4F3FF"/>
+    </linearGradient>
+    <linearGradient id="studio-glass-accent-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#059669"/>
+      <stop offset="50%" stop-color="#0D9488"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+    <linearGradient id="studio-glass-glass-fill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.86"/>
+      <stop offset="55%" stop-color="#FFFFFF" stop-opacity="0.64"/>
+      <stop offset="100%" stop-color="#F8FAFC" stop-opacity="0.54"/>
+    </linearGradient>
+    <linearGradient id="studio-glass-glass-sheen" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="studio-glass-glass-rim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.98"/>
+      <stop offset="45%" stop-color="#A7F3D0" stop-opacity="0.72"/>
+      <stop offset="75%" stop-color="#BAE6FD" stop-opacity="0.68"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.92"/>
+    </linearGradient>
+    <linearGradient id="studio-glass-chip-fill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#F1F5F9" stop-opacity="0.68"/>
+    </linearGradient>
+    <linearGradient id="studio-glass-sweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.52"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="studio-glass-shadow" x="-12%" y="-16%" width="124%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#0F172A" flood-opacity="0.075"/>
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0D9488" flood-opacity="0.06"/>
+    </filter>
+    <filter id="studio-glass-orb-blur" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="56"/>
+    </filter>
+    <filter id="studio-glass-orb-blur-lg" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="66"/>
+    </filter>
+    <clipPath id="studio-glass-outer">
+      <rect x="0.75" y="0.75" width="1198.5" height="202.5" rx="24"/>
+    </clipPath>
+    <clipPath id="studio-glass-card">
+      <rect x="20" y="18" width="1160" height="168" rx="19"/>
+    </clipPath>
+    <style>
+      @keyframes studioSheen {
+        0% { transform: translateX(-300px) skewX(-22deg); opacity: 0; }
+        18% { opacity: 1; }
+        82% { opacity: 1; }
+        100% { transform: translateX(1320px) skewX(-22deg); opacity: 0; }
+      }
+      .s-sheen { animation: studioSheen 7.5s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#studio-glass-outer)">
+    <rect width="1200" height="204" fill="url(#studio-glass-backdrop)"/>
+    <g filter="url(#studio-glass-orb-blur)">
+      <ellipse cx="160" cy="40" rx="240" ry="130" fill="#34D399" opacity="0.46"/>
+      <ellipse cx="640" cy="190" rx="260" ry="120" fill="#5EEAD4" opacity="0.38"/>
+      <ellipse cx="1050" cy="45" rx="250" ry="140" fill="#38BDF8" opacity="0.42"/>
+      <ellipse cx="920" cy="180" rx="180" ry="100" fill="#C4B5FD" opacity="0.34"/>
+    </g>
+
+    <!-- Main Glass Card -->
+    <g filter="url(#studio-glass-shadow)">
+      <rect x="20" y="18" width="1160" height="168" rx="19" fill="url(#studio-glass-glass-fill)" stroke="url(#studio-glass-glass-rim)" stroke-width="1.5"/>
+    </g>
+    <g clip-path="url(#studio-glass-card)">
+      <rect x="20" y="18" width="1160" height="54" fill="url(#studio-glass-glass-sheen)" opacity="0.56"/>
+      <rect class="s-sheen" x="0" y="0" width="160" height="210" fill="url(#studio-glass-sweep)"/>
+    </g>
+
+    <!-- Badge -->
+    <rect x="50" y="34" width="194" height="26" rx="13" fill="url(#studio-glass-chip-fill)" stroke="#FFFFFF" stroke-width="1.2"/>
+    <circle cx="64" cy="47" r="3.8" fill="#10B981"/>
+    <text x="75" y="51" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" font-weight="700" letter-spacing="0.6" fill="#0F766E">FLAGSHIP · LIVE STUDIO</text>
+
+    <!-- Title & Description -->
+    <text x="50" y="88" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="25" font-weight="800" letter-spacing="-0.5" fill="#0B1324">Personal Studio <tspan fill="url(#studio-glass-accent-grad)" font-weight="700">— abolfazlnasiri.com</tspan></text>
+    <text x="50" y="114" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#334155">Persian-first personal studio website featuring an interactive project estimator,</text>
+    <text x="50" y="133" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#334155">detailed case studies, and an authenticated client workspace.</text>
+
+    <!-- Tech Pills -->
+    <g transform="translate(50, 144)"><rect width="92" height="30" rx="15" fill="url(#studio-glass-chip-fill)" stroke="#FFFFFF" stroke-width="1.25"/><circle cx="14" cy="15" r="4" fill="#10B981"/><text x="25" y="19.2" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#0B1324">Next.js 16</text></g><g transform="translate(150, 144)"><rect width="98" height="30" rx="15" fill="url(#studio-glass-chip-fill)" stroke="#FFFFFF" stroke-width="1.25"/><circle cx="14" cy="15" r="4" fill="#3178C6"/><text x="25" y="19.2" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#0B1324">TypeScript</text></g><g transform="translate(256, 144)"><rect width="104" height="30" rx="15" fill="url(#studio-glass-chip-fill)" stroke="#FFFFFF" stroke-width="1.25"/><circle cx="14" cy="15" r="4" fill="#06B6D4"/><text x="25" y="19.2" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#0B1324">Tailwind v4</text></g><g transform="translate(368, 144)"><rect width="77" height="30" rx="15" fill="url(#studio-glass-chip-fill)" stroke="#FFFFFF" stroke-width="1.25"/><circle cx="14" cy="15" r="4" fill="#5A67D8"/><text x="25" y="19.2" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#0B1324">Prisma</text></g><g transform="translate(453, 144)"><rect width="79" height="30" rx="15" fill="url(#studio-glass-chip-fill)" stroke="#FFFFFF" stroke-width="1.25"/><circle cx="14" cy="15" r="4" fill="#4479A1"/><text x="25" y="19.2" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#0B1324">MySQL</text></g>
+
+    <!-- Right Mini Glass Highlight Panel -->
+    <g transform="translate(838, 34)">
+      <rect width="268" height="136" rx="15" fill="url(#studio-glass-chip-fill)" stroke="#FFFFFF" stroke-width="1.3"/>
+      <text x="20" y="27" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.2" font-weight="700" letter-spacing="0.9" fill="#475569">HIGHLIGHTS</text>
+      <line x1="20" y1="36" x2="248" y2="36" stroke="#0F172A" stroke-width="0.6" opacity="0.08"/>
+      <circle cx="24" cy="52" r="3.8" fill="#10B981"/><text x="36" y="56.2" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.6" font-weight="600" fill="#0B1324">RTL Persian First</text><circle cx="24" cy="83" r="3.8" fill="#0284C7"/><text x="36" y="87.2" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.6" font-weight="600" fill="#0B1324">Interactive Estimator</text><circle cx="24" cy="114" r="3.8" fill="#7C3AED"/><text x="36" y="118.2" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.6" font-weight="600" fill="#0B1324">Client Workspace</text>
+    </g>
+
+    <!-- Top-right glass arrow button -->
+    <g transform="translate(1122, 34)">
+      <rect width="34" height="34" rx="11" fill="url(#studio-glass-chip-fill)" stroke="#FFFFFF" stroke-width="1.3"/>
+      <path d="M12.5 21.5L21.5 12.5M21.5 12.5H14.5M21.5 12.5V19.5" stroke="#0B1324" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+  <rect x="0.75" y="0.75" width="1198.5" height="202.5" rx="24" stroke="#D8EAE6" stroke-width="1.25"/>
+</svg>

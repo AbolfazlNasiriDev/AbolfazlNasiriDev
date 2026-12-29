@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="588" height="208" viewBox="0 0 588 208" fill="none" role="img" aria-label="Nexora">
+  <defs>
+    
+    <linearGradient id="proj-nexora-glass-backdrop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F6FAFD"/>
+      <stop offset="50%" stop-color="#EDF8F5"/>
+      <stop offset="100%" stop-color="#F4F3FF"/>
+    </linearGradient>
+    <linearGradient id="proj-nexora-glass-accent-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#059669"/>
+      <stop offset="50%" stop-color="#0D9488"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+    <linearGradient id="proj-nexora-glass-glass-fill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.86"/>
+      <stop offset="55%" stop-color="#FFFFFF" stop-opacity="0.64"/>
+      <stop offset="100%" stop-color="#F8FAFC" stop-opacity="0.54"/>
+    </linearGradient>
+    <linearGradient id="proj-nexora-glass-glass-sheen" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="proj-nexora-glass-glass-rim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.98"/>
+      <stop offset="45%" stop-color="#A7F3D0" stop-opacity="0.72"/>
+      <stop offset="75%" stop-color="#BAE6FD" stop-opacity="0.68"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.92"/>
+    </linearGradient>
+    <linearGradient id="proj-nexora-glass-chip-fill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#F1F5F9" stop-opacity="0.68"/>
+    </linearGradient>
+    <linearGradient id="proj-nexora-glass-sweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.52"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="proj-nexora-glass-shadow" x="-12%" y="-16%" width="124%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#0F172A" flood-opacity="0.075"/>
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0D9488" flood-opacity="0.06"/>
+    </filter>
+    <filter id="proj-nexora-glass-orb-blur" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="56"/>
+    </filter>
+    <filter id="proj-nexora-glass-orb-blur-lg" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="66"/>
+    </filter>
+    <clipPath id="proj-nexora-glass-outer">
+      <rect x="0.75" y="0.75" width="586.5" height="206.5" rx="22"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#proj-nexora-glass-outer)">
+    <rect width="588" height="208" fill="url(#proj-nexora-glass-backdrop)"/>
+    <g filter="url(#proj-nexora-glass-orb-blur)">
+      <ellipse cx="100" cy="40" rx="180" ry="120" fill="#34D399" opacity="0.44"/>
+      <ellipse cx="510" cy="180" rx="190" ry="120" fill="#5EEAD4" opacity="0.42"/>
+    </g>
+
+    <!-- Frosted Glass Card -->
+    <g filter="url(#proj-nexora-glass-shadow)">
+      <rect x="18" y="16" width="552" height="176" rx="18" fill="url(#proj-nexora-glass-glass-fill)" stroke="url(#proj-nexora-glass-glass-rim)" stroke-width="1.4"/>
+    </g>
+    <rect x="18" y="16" width="552" height="50" rx="18" fill="url(#proj-nexora-glass-glass-sheen)" opacity="0.54"/>
+
+    <!-- Badge -->
+    <rect x="42" y="34" width="151" height="25" rx="12.5" fill="url(#proj-nexora-glass-chip-fill)" stroke="#FFFFFF" stroke-width="1.2"/>
+    <circle cx="55" cy="46.5" r="3.6" fill="#10B981"/>
+    <text x="66" y="50.2" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.0" font-weight="700" letter-spacing="0.55" fill="#0F766E">PUBLIC · PLATFORM</text>
+
+    <!-- Arrow button -->
+    <g transform="translate(514, 32)">
+      <rect width="32" height="32" rx="10" fill="url(#proj-nexora-glass-chip-fill)" stroke="#FFFFFF" stroke-width="1.25"/>
+      <path d="M11.5 20.5L20.5 11.5M20.5 11.5H13.8M20.5 11.5V18.2" stroke="#0B1324" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+
+    <!-- Title & Desc -->
+    <text x="42" y="88" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22.5" font-weight="800" letter-spacing="-0.45" fill="#0B1324">Nexora</text>
+    <text x="42" y="114" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.6" fill="#334155">Modern web platform architecture and core</text>
+    <text x="42" y="133" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.6" fill="#334155">source code for the Nexora ecosystem.</text>
+
+    <!-- Tech Pills -->
+    <g transform="translate(42, 148)"><rect width="93" height="28" rx="14" fill="url(#proj-nexora-glass-chip-fill)" stroke="#FFFFFF" stroke-width="1.2"/><circle cx="13" cy="14" r="3.9" fill="#EAB308"/><text x="23" y="18" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.8" font-weight="600" fill="#0B1324">JavaScript</text></g><g transform="translate(143, 148)"><rect width="74" height="28" rx="14" fill="url(#proj-nexora-glass-chip-fill)" stroke="#FFFFFF" stroke-width="1.2"/><circle cx="13" cy="14" r="3.9" fill="#EA580C"/><text x="23" y="18" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.8" font-weight="600" fill="#0B1324">HTML5</text></g><g transform="translate(225, 148)"><rect width="64" height="28" rx="14" fill="url(#proj-nexora-glass-chip-fill)" stroke="#FFFFFF" stroke-width="1.2"/><circle cx="13" cy="14" r="3.9" fill="#7C3AED"/><text x="23" y="18" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.8" font-weight="600" fill="#0B1324">CSS3</text></g>
+  </g>
+  <rect x="0.75" y="0.75" width="586.5" height="206.5" rx="22" stroke="#D8EAE6" stroke-width="1.25"/>
+</svg>

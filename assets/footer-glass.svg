@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="195" viewBox="0 0 1200 195" fill="none" role="img" aria-label="Learn. Build. Evolve. — Abolfazl Nasiri">
+  <defs>
+    
+    <linearGradient id="footer-glass-backdrop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F6FAFD"/>
+      <stop offset="50%" stop-color="#EDF8F5"/>
+      <stop offset="100%" stop-color="#F4F3FF"/>
+    </linearGradient>
+    <linearGradient id="footer-glass-accent-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#059669"/>
+      <stop offset="50%" stop-color="#0D9488"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+    <linearGradient id="footer-glass-glass-fill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.86"/>
+      <stop offset="55%" stop-color="#FFFFFF" stop-opacity="0.64"/>
+      <stop offset="100%" stop-color="#F8FAFC" stop-opacity="0.54"/>
+    </linearGradient>
+    <linearGradient id="footer-glass-glass-sheen" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="footer-glass-glass-rim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.98"/>
+      <stop offset="45%" stop-color="#A7F3D0" stop-opacity="0.72"/>
+      <stop offset="75%" stop-color="#BAE6FD" stop-opacity="0.68"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.92"/>
+    </linearGradient>
+    <linearGradient id="footer-glass-chip-fill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#F1F5F9" stop-opacity="0.68"/>
+    </linearGradient>
+    <linearGradient id="footer-glass-sweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.52"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="footer-glass-shadow" x="-12%" y="-16%" width="124%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#0F172A" flood-opacity="0.075"/>
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0D9488" flood-opacity="0.06"/>
+    </filter>
+    <filter id="footer-glass-orb-blur" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="56"/>
+    </filter>
+    <filter id="footer-glass-orb-blur-lg" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="66"/>
+    </filter>
+    <clipPath id="footer-glass-outer">
+      <rect x="0.75" y="0.75" width="1198.5" height="193.5" rx="24"/>
+    </clipPath>
+    <style>
+      @keyframes waveA {
+        0%, 100% { transform: translateX(0px); }
+        50% { transform: translateX(-28px); }
+      }
+      @keyframes waveB {
+        0%, 100% { transform: translateX(-18px); }
+        50% { transform: translateX(22px); }
+      }
+      .wa { animation: waveA 11s ease-in-out infinite; }
+      .wb { animation: waveB 14s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#footer-glass-outer)">
+    <rect width="1200" height="195" fill="url(#footer-glass-backdrop)"/>
+    <g filter="url(#footer-glass-orb-blur)">
+      <ellipse cx="260" cy="60" rx="240" ry="130" fill="#34D399" opacity="0.40"/>
+      <ellipse cx="940" cy="140" rx="250" ry="130" fill="#38BDF8" opacity="0.38"/>
+      <ellipse cx="620" cy="40" rx="220" ry="110" fill="#C4B5FD" opacity="0.34"/>
+    </g>
+
+    <!-- Liquid translucent waves -->
+    <path class="wa" d="M-40 138 C 190 106, 380 166, 630 134 C 890 104, 1050 160, 1280 128 L 1280 210 L -40 210 Z" fill="#10B981" opacity="0.13"/>
+    <path class="wb" d="M-60 152 C 210 178, 430 116, 670 148 C 910 178, 1090 122, 1300 150 L 1300 210 L -60 210 Z" fill="#0EA5E9" opacity="0.12"/>
+
+    <!-- Center floating Liquid Glass pill -->
+    <g filter="url(#footer-glass-shadow)">
+      <rect x="270" y="34" width="660" height="114" rx="24" fill="url(#footer-glass-glass-fill)" stroke="url(#footer-glass-glass-rim)" stroke-width="1.5"/>
+    </g>
+    <rect x="270" y="34" width="660" height="44" rx="24" fill="url(#footer-glass-glass-sheen)" opacity="0.6"/>
+
+    <line x1="330" y1="81" x2="386" y2="81" stroke="url(#footer-glass-accent-grad)" stroke-width="2" stroke-linecap="round"/>
+    <line x1="814" y1="81" x2="870" y2="81" stroke="url(#footer-glass-accent-grad)" stroke-width="2" stroke-linecap="round"/>
+
+    <text x="600" y="90" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="25" font-weight="800" letter-spacing="4.6" fill="#0B1324">LEARN.  <tspan fill="url(#footer-glass-accent-grad)">BUILD.</tspan>  EVOLVE.</text>
+    <text x="600" y="124" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.4" font-weight="600" letter-spacing="0.35" fill="#475569">Abolfazl Nasiri  ·  abolfazlnasiri.com  ·  @AbolfazlNasiriDev</text>
+  </g>
+  <rect x="0.75" y="0.75" width="1198.5" height="193.5" rx="24" stroke="#D8EAE6" stroke-width="1.25"/>
+</svg>

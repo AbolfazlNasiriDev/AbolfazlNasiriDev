@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="224" height="46" viewBox="0 0 224 46" fill="none" role="img" aria-label="abolfazlnasiri.com">
+  <defs>
+    
+        <linearGradient id="cta-site-glass-fill" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#10B981"/>
+          <stop offset="55%" stop-color="#0D9488"/>
+          <stop offset="100%" stop-color="#0284C7"/>
+        </linearGradient>
+    <linearGradient id="cta-site-glass-sheen" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="cta-site-glass-clip">
+      <rect x="1" y="1" width="222" height="44" rx="22"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#cta-site-glass-clip)">
+    <rect x="1" y="1" width="222" height="44" rx="22" fill="url(#cta-site-glass-fill)"/>
+    <rect x="1" y="1" width="222" height="22" fill="url(#cta-site-glass-sheen)"/>
+  </g>
+  <rect x="1" y="1" width="222" height="44" rx="22" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="1.3"/>
+  <g transform="translate(22, 11)"><circle cx="12" cy="12" r="7.5" stroke="#FFFFFF" stroke-width="1.7"/><path d="M4.8 12H19.2M12 4.5C14.1 6.7 15.2 9.2 15.2 12C15.2 14.8 14.1 17.3 12 19.5C9.9 17.3 8.8 14.8 8.8 12C8.8 9.2 9.9 6.7 12 4.5Z" stroke="#FFFFFF" stroke-width="1.5"/></g>
+  <text x="53" y="27.5" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.2" font-weight="650" fill="#FFFFFF">abolfazlnasiri.com</text>
+</svg>
