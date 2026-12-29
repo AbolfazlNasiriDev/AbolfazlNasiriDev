@@ -12,21 +12,7 @@
 
 <br/>
 
-<a href="https://abolfazlnasiri.com">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/cta-site-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/cta-site-light.svg" />
-    <img src="./assets/cta-site-dark.svg" width="210" height="42" alt="abolfazlnasiri.com" />
-  </picture>
-</a>
-&nbsp;&nbsp;
-<a href="https://github.com/AbolfazlNasiriDev?tab=repositories">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/cta-repos-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/cta-repos-light.svg" />
-    <img src="./assets/cta-repos-dark.svg" width="210" height="42" alt="Explore Repositories" />
-  </picture>
-</a>
+<a href="https://abolfazlnasiri.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cta-site-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/cta-site-light.svg" /><img src="./assets/cta-site-dark.svg" width="210" height="42" alt="abolfazlnasiri.com" /></picture></a>&nbsp;&nbsp;<a href="https://github.com/AbolfazlNasiriDev?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cta-repos-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/cta-repos-light.svg" /><img src="./assets/cta-repos-dark.svg" width="210" height="42" alt="Explore Repositories" /></picture></a>
 
 <br/><br/>
 
@@ -38,39 +24,17 @@
 
 <br/><br/>
 
-### `02 / SELECTED WORK`
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/work-header-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/work-header-light.svg" />
+  <img width="100%" src="./assets/work-header-dark.svg" alt="02 / Selected Work" />
+</picture>
 
-<a href="https://github.com/AbolfazlNasiriDev/nexora">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/project-nexora-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/project-nexora-light.svg" />
-    <img width="49%" src="./assets/project-nexora-dark.svg" alt="Nexora" />
-  </picture>
-</a>
-&nbsp;
-<a href="https://github.com/AbolfazlNasiriDev">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/project-jaber-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/project-jaber-light.svg" />
-    <img width="49%" src="./assets/project-jaber-dark.svg" alt="Jaber School" />
-  </picture>
-</a>
+<br/>
 
-<a href="https://abolfazlnasiri.com">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/project-studio-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/project-studio-light.svg" />
-    <img width="49%" src="./assets/project-studio-dark.svg" alt="Personal Studio" />
-  </picture>
-</a>
-&nbsp;
-<a href="https://github.com/Metixpro/Macron-Agent">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/project-macron-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/project-macron-light.svg" />
-    <img width="49%" src="./assets/project-macron-dark.svg" alt="Macron Agent" />
-  </picture>
-</a>
+<a href="https://github.com/AbolfazlNasiriDev/nexora"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-nexora-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/project-nexora-light.svg" /><img width="49%" src="./assets/project-nexora-dark.svg" alt="Nexora" /></picture></a>&nbsp;<a href="https://github.com/AbolfazlNasiriDev"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-jaber-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/project-jaber-light.svg" /><img width="49%" src="./assets/project-jaber-dark.svg" alt="Jaber School" /></picture></a>
+
+<a href="https://abolfazlnasiri.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-studio-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/project-studio-light.svg" /><img width="49%" src="./assets/project-studio-dark.svg" alt="Personal Studio" /></picture></a>&nbsp;<a href="https://github.com/Metixpro/Macron-Agent"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/project-macron-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/project-macron-light.svg" /><img width="49%" src="./assets/project-macron-dark.svg" alt="Macron Agent" /></picture></a>
 
 <br/><br/>
 

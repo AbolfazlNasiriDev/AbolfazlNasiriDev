@@ -373,7 +373,7 @@ PROJECTS = [
         "badge": "PRODUCTION · SYSTEM",
         "desc1": "Complete school management portal built",
         "desc2": "for Honarestan Jaber ibn Hayyan, Sari.",
-        "pills": [("Next.js", "#10B981"), ("TypeScript", "#3178C6"), ("Prisma", "#2D3748"), ("PostgreSQL", "#4169E1")],
+        "pills": [("Next.js", "#10B981"), ("TypeScript", "#3178C6"), ("Prisma", "#5A67D8"), ("PostgreSQL", "#4169E1")],
         "accent": "#06B6D4",
     },
     {
@@ -382,7 +382,7 @@ PROJECTS = [
         "badge": "PORTFOLIO · WORKSPACE",
         "desc1": "Persian-first studio website with interactive",
         "desc2": "project estimator and client workspace.",
-        "pills": [("Next.js 16", "#10B981"), ("Tailwind v4", "#06B6D4"), ("Prisma", "#2D3748"), ("MySQL", "#4479A1")],
+        "pills": [("Next.js 16", "#10B981"), ("Tailwind v4", "#06B6D4"), ("Prisma", "#5A67D8"), ("MySQL", "#4479A1")],
         "accent": "#10B981",
     },
     {
@@ -495,6 +495,36 @@ STACK_ROWS = [
 ]
 
 
+def est_text_width(text: str, font_size: float) -> float:
+    """Estimate proportional sans-serif text width so pills have balanced padding."""
+    units = 0.0
+    for ch in text:
+        if ch in "ilI1.,:;|!":
+            units += 0.30
+        elif ch in "ftjr ":
+            units += 0.36
+        elif ch in "mwMW":
+            units += 0.86
+        elif ch == "&":
+            units += 0.68
+        elif ch.isupper():
+            units += 0.66
+        else:
+            units += 0.54
+    return units * font_size
+
+
+def build_section_header(mode: str, num: str, title: str, right: str) -> str:
+    t = THEMES[mode]
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="34" viewBox="0 0 1200 34" fill="none" role="img" aria-label="{esc(num)} / {esc(title)}">
+  <g>
+    <circle cx="8" cy="18" r="3.5" fill="{t["emerald"]}"/>
+    <text x="20" y="22" font-family="{MONO}" font-size="11.5" font-weight="600" letter-spacing="1.2" fill="{t["heading"]}">{esc(num)} / {esc(title)}</text>
+    <text x="1196" y="22" text-anchor="end" font-family="{MONO}" font-size="10.5" font-weight="500" letter-spacing="1" fill="{t["muted"]}">{esc(right)}</text>
+  </g>
+</svg>'''
+
+
 def build_stack(mode: str) -> str:
     t = THEMES[mode]
     row_svgs = []
@@ -509,7 +539,7 @@ def build_stack(mode: str) -> str:
         )
         cx = 258
         for name, color in items:
-            w = max(78, int(len(name) * 8.6 + 38))
+            w = max(72, int(round(est_text_width(name, 12.8) + 42)))
             row_svgs.append(
                 f'  <g transform="translate({cx}, {chip_y})">'
                 f'<rect width="{w}" height="34" rx="10" fill="{t["chip_bg"]}" stroke="{t["chip_border"]}" stroke-width="1"/>'
@@ -618,6 +648,12 @@ def main() -> None:
 
         write_svg(f"craft-{mode}.svg", build_craft(mode))
         generated.append(f"craft-{mode}.svg")
+
+        write_svg(
+            f"work-header-{mode}.svg",
+            build_section_header(mode, "02", "SELECTED WORK", "SHIPPED PRODUCTS & OPEN SOURCE"),
+        )
+        generated.append(f"work-header-{mode}.svg")
 
         for proj in PROJECTS:
             fname = f'project-{proj["slug"]}-{mode}.svg'
